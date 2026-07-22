@@ -1,0 +1,82 @@
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    container: {
+      center: true,
+    },
+    extend: {
+      colors: {
+        apple: {
+          blue: '#007AFF',
+          'blue-dark': '#0051D5',
+          purple: '#5856D6',
+          'purple-dark': '#4644B4',
+          green: '#34C759',
+          orange: '#FF9500',
+          red: '#FF3B30',
+          pink: '#FF2D55',
+          teal: '#5AC8FA',
+          sunset: '#FF6B35',
+          'sunset-dark': '#E55A2B',
+          forest: '#2E7D32',
+          'forest-light': '#43A047',
+          coral: '#FF6B6B',
+          'coral-dark': '#EE5A5A',
+          indigo: '#3F51B5',
+          'indigo-dark': '#303F9F',
+          mint: '#4ECDC4',
+          'mint-light': '#6DD5CE',
+          lavender: '#E1BEE7',
+          'lavender-dark': '#CE93D8',
+          amber: '#FFC107',
+          'amber-dark': '#FFA000',
+          rose: '#E91E63',
+          cyan: '#00BCD4',
+          gray: {
+            50: '#F9F9F9',
+            100: '#F2F2F7',
+            200: '#E5E5EA',
+            300: '#D1D1D6',
+            400: '#C7C7CC',
+            500: '#AEAEB2',
+            600: '#8E8E93',
+            700: '#636366',
+            800: '#48484A',
+            900: '#1C1C1E',
+          },
+        },
+      },
+      fontFamily: {
+        sans: [
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'SF Pro Display',
+          'SF Pro Text',
+          'Helvetica Neue',
+          'Noto Sans',
+          'Helvetica',
+          'Arial',
+          'sans-serif',
+        ],
+      },
+      borderRadius: {
+        'apple': '1rem',
+        'apple-lg': '1.5rem',
+        'apple-xl': '2rem',
+      },
+      transitionTimingFunction: {
+        'spring': 'cubic-bezier(0.32, 0.72, 0, 1)',
+        'spring-bounce': 'cubic-bezier(0.68, -0.2, 0.265, 1.2)',
+      },
+      transitionDuration: {
+        'spring-fast': '150ms',
+        'spring': '300ms',
+        'spring-slow': '500ms',
+      },
+    },
+  },
+  plugins: [],
+};

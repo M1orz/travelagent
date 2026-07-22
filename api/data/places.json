@@ -1,0 +1,410 @@
+{
+  "cities": {
+    "成都": {
+      "name": "成都",
+      "lat": 30.5728,
+      "lng": 104.0668,
+      "description": "天府之国，美食之都",
+      "attractions": [
+        {"id": "cd-1", "name": "锦里古街", "category": "attraction", "lat": 30.5613, "lng": 104.0372, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "成都武侯祠旁的仿古商业街"},
+        {"id": "cd-2", "name": "宽窄巷子", "category": "attraction", "lat": 30.6602, "lng": 104.0361, "rating": 4.4, "cost": 0, "duration": 150, "tags": ["历史文化", "购物"], "description": "由宽巷子、窄巷子、井巷子组成的清代古街道"},
+        {"id": "cd-3", "name": "大熊猫繁育研究基地", "category": "attraction", "lat": 30.7467, "lng": 104.1180, "rating": 4.8, "cost": 55, "duration": 180, "tags": ["亲子活动", "自然风光"], "description": "全球最大的大熊猫人工繁育迁地保护中心"},
+        {"id": "cd-4", "name": "武侯祠", "category": "attraction", "lat": 30.5616, "lng": 104.0387, "rating": 4.6, "cost": 50, "duration": 90, "tags": ["历史文化"], "description": "纪念诸葛亮的武侯祠"},
+        {"id": "cd-5", "name": "杜甫草堂", "category": "attraction", "lat": 30.6388, "lng": 104.0095, "rating": 4.5, "cost": 50, "duration": 90, "tags": ["历史文化", "自然风光"], "description": "唐代诗人杜甫流寓成都时的故居"},
+        {"id": "cd-6", "name": "青城山", "category": "attraction", "lat": 30.9428, "lng": 103.6788, "rating": 4.7, "cost": 80, "duration": 360, "tags": ["自然风光", "历史文化"], "description": "道教发源地之一"},
+        {"id": "cd-7", "name": "都江堰", "category": "attraction", "lat": 31.0023, "lng": 103.6093, "rating": 4.7, "cost": 80, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "世界文化遗产"},
+        {"id": "cd-8", "name": "春熙路", "category": "shopping", "lat": 30.5789, "lng": 104.0657, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物"], "description": "成都最繁华的商业街"},
+        {"id": "cd-9", "name": "玉林路", "category": "entertainment", "lat": 30.6146, "lng": 104.0320, "rating": 4.3, "cost": 0, "duration": 180, "tags": ["娱乐", "美食"], "description": "赵雷《成都》歌中唱到的玉林路小酒馆"},
+        {"id": "cd-10", "name": "东郊记忆", "category": "entertainment", "lat": 30.6694, "lng": 104.0897, "rating": 4.2, "cost": 0, "duration": 120, "tags": ["娱乐", "摄影"], "description": "原国营红光电子管厂旧址改造的文创园区"}
+      ],
+      "restaurants": [
+        {"id": "cd-r1", "name": "陈麻婆豆腐", "category": "restaurant", "lat": 30.6428, "lng": 104.0193, "rating": 4.5, "avgCost": 80, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "cd-r2", "name": "龙抄手", "category": "restaurant", "lat": 30.5785, "lng": 104.0645, "rating": 4.4, "avgCost": 40, "tags": ["美食"], "description": "成都名小吃"},
+        {"id": "cd-r3", "name": "蜀大侠火锅", "category": "restaurant", "lat": 30.6403, "lng": 104.0585, "rating": 4.6, "avgCost": 100, "tags": ["美食"], "description": "正宗四川火锅"},
+        {"id": "cd-r4", "name": "钢管厂五区小郡肝", "category": "restaurant", "lat": 30.6605, "lng": 104.0386, "rating": 4.5, "avgCost": 85, "tags": ["美食"], "description": "成都知名串串香"}
+      ],
+      "hotels": [
+        {"id": "cd-h1", "name": "成都太古里博舍酒店", "category": "hotel", "lat": 30.5770, "lng": 104.0652, "rating": 4.8, "avgCost": 1200, "tags": ["住宿"], "description": "位于太古里核心区域"},
+        {"id": "cd-h2", "name": "全季酒店(成都春熙路店)", "category": "hotel", "lat": 30.5765, "lng": 104.0645, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "cd-h3", "name": "如家精选酒店", "category": "hotel", "lat": 30.5795, "lng": 104.0680, "rating": 4.3, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "北京": {
+      "name": "北京",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "description": "中华人民共和国首都，历史文化名城",
+      "attractions": [
+        {"id": "bj-1", "name": "故宫博物院", "category": "attraction", "lat": 39.9163, "lng": 116.3972, "rating": 4.9, "cost": 60, "duration": 240, "tags": ["历史文化"], "description": "明清两代皇家宫殿"},
+        {"id": "bj-2", "name": "天安门广场", "category": "attraction", "lat": 39.9042, "lng": 116.4074, "rating": 4.8, "cost": 0, "duration": 60, "tags": ["历史文化"], "description": "世界上最大的城市广场"},
+        {"id": "bj-3", "name": "八达岭长城", "category": "attraction", "lat": 40.3519, "lng": 116.0393, "rating": 4.8, "cost": 40, "duration": 240, "tags": ["历史文化", "自然风光"], "description": "万里长城的重要组成部分"},
+        {"id": "bj-4", "name": "颐和园", "category": "attraction", "lat": 39.9999, "lng": 116.2755, "rating": 4.8, "cost": 30, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "中国现存规模最大的皇家园林"},
+        {"id": "bj-5", "name": "天坛", "category": "attraction", "lat": 39.8822, "lng": 116.4066, "rating": 4.7, "cost": 34, "duration": 120, "tags": ["历史文化"], "description": "明清两代皇帝祭天祈谷的场所"},
+        {"id": "bj-6", "name": "鸟巢", "category": "attraction", "lat": 39.9919, "lng": 116.3963, "rating": 4.5, "cost": 50, "duration": 90, "tags": ["娱乐", "摄影"], "description": "2008年北京奥运会主体育场"},
+        {"id": "bj-7", "name": "南锣鼓巷", "category": "attraction", "lat": 39.9270, "lng": 116.4065, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "北京最古老的街区之一"},
+        {"id": "bj-8", "name": "什刹海", "category": "attraction", "lat": 39.9340, "lng": 116.3990, "rating": 4.5, "cost": 0, "duration": 180, "tags": ["自然风光", "娱乐"], "description": "北京城内面积最大的历史街区"},
+        {"id": "bj-9", "name": "三里屯", "category": "shopping", "lat": 39.9390, "lng": 116.4580, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "娱乐"], "description": "北京最繁华的商业区"},
+        {"id": "bj-10", "name": "王府井", "category": "shopping", "lat": 39.9140, "lng": 116.4070, "rating": 4.3, "cost": 0, "duration": 120, "tags": ["购物"], "description": "北京著名商业街"}
+      ],
+      "restaurants": [
+        {"id": "bj-r1", "name": "北京全聚德", "category": "restaurant", "lat": 39.9145, "lng": 116.4075, "rating": 4.6, "avgCost": 200, "tags": ["美食"], "description": "中华老字号，北京烤鸭"},
+        {"id": "bj-r2", "name": "四季民福", "category": "restaurant", "lat": 39.9200, "lng": 116.4000, "rating": 4.8, "avgCost": 180, "tags": ["美食"], "description": "北京人气烤鸭店"},
+        {"id": "bj-r3", "name": "老北京炸酱面", "category": "restaurant", "lat": 39.9275, "lng": 116.4060, "rating": 4.4, "avgCost": 40, "tags": ["美食"], "description": "地道北京风味"},
+        {"id": "bj-r4", "name": "护国寺小吃", "category": "restaurant", "lat": 39.9360, "lng": 116.3880, "rating": 4.3, "avgCost": 35, "tags": ["美食"], "description": "北京传统小吃"}
+      ],
+      "hotels": [
+        {"id": "bj-h1", "name": "北京国贸大酒店", "category": "hotel", "lat": 39.9110, "lng": 116.4770, "rating": 4.8, "avgCost": 1500, "tags": ["住宿"], "description": "CBD核心区域地标酒店"},
+        {"id": "bj-h2", "name": "汉庭酒店(北京天安门店)", "category": "hotel", "lat": 39.9080, "lng": 116.4000, "rating": 4.3, "avgCost": 350, "tags": ["住宿"], "description": "地理位置优越的经济型酒店"},
+        {"id": "bj-h3", "name": "7天连锁酒店", "category": "hotel", "lat": 39.9160, "lng": 116.4100, "rating": 4.1, "avgCost": 200, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "上海": {
+      "name": "上海",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "description": "国际化大都市，东方明珠",
+      "attractions": [
+        {"id": "sh-1", "name": "东方明珠塔", "category": "attraction", "lat": 31.2397, "lng": 121.4998, "rating": 4.6, "cost": 199, "duration": 120, "tags": ["摄影", "娱乐"], "description": "上海地标性建筑"},
+        {"id": "sh-2", "name": "外滩", "category": "attraction", "lat": 31.2397, "lng": 121.4998, "rating": 4.8, "cost": 0, "duration": 120, "tags": ["摄影", "自然风光"], "description": "上海最具代表性的景观"},
+        {"id": "sh-3", "name": "上海迪士尼乐园", "category": "attraction", "lat": 31.1443, "lng": 121.6260, "rating": 4.8, "cost": 399, "duration": 480, "tags": ["亲子活动", "娱乐"], "description": "中国大陆第一座迪士尼乐园"},
+        {"id": "sh-4", "name": "豫园", "category": "attraction", "lat": 31.2320, "lng": 121.4920, "rating": 4.5, "cost": 40, "duration": 90, "tags": ["历史文化", "购物"], "description": "江南古典园林"},
+        {"id": "sh-5", "name": "南京路步行街", "category": "shopping", "lat": 31.2380, "lng": 121.4930, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物"], "description": "中华商业第一街"},
+        {"id": "sh-6", "name": "陆家嘴", "category": "attraction", "lat": 31.2397, "lng": 121.5080, "rating": 4.7, "cost": 0, "duration": 120, "tags": ["摄影", "购物"], "description": "上海金融中心"},
+        {"id": "sh-7", "name": "田子坊", "category": "attraction", "lat": 31.2180, "lng": 121.4690, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "上海最具文艺气息的弄堂"},
+        {"id": "sh-8", "name": "上海博物馆", "category": "attraction", "lat": 31.2330, "lng": 121.4740, "rating": 4.7, "cost": 0, "duration": 180, "tags": ["历史文化"], "description": "中国古代艺术博物馆"},
+        {"id": "sh-9", "name": "武康路", "category": "attraction", "lat": 31.2080, "lng": 121.4480, "rating": 4.5, "cost": 0, "duration": 90, "tags": ["历史文化", "摄影"], "description": "上海最浪漫的马路"},
+        {"id": "sh-10", "name": "徐家汇", "category": "shopping", "lat": 31.1930, "lng": 121.4380, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物"], "description": "上海西南部商业中心"}
+      ],
+      "restaurants": [
+        {"id": "sh-r1", "name": "上海老饭店", "category": "restaurant", "lat": 31.2300, "lng": 121.4900, "rating": 4.5, "avgCost": 150, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "sh-r2", "name": "绿波廊", "category": "restaurant", "lat": 31.2315, "lng": 121.4915, "rating": 4.6, "avgCost": 200, "tags": ["美食"], "description": "上海著名本帮菜馆"},
+        {"id": "sh-r3", "name": "南翔馒头店", "category": "restaurant", "lat": 31.2318, "lng": 121.4918, "rating": 4.5, "avgCost": 60, "tags": ["美食"], "description": "上海小笼包"},
+        {"id": "sh-r4", "name": "小杨生煎", "category": "restaurant", "lat": 31.2385, "lng": 121.4945, "rating": 4.4, "avgCost": 35, "tags": ["美食"], "description": "上海著名生煎包"}
+      ],
+      "hotels": [
+        {"id": "sh-h1", "name": "上海浦东丽思卡尔顿酒店", "category": "hotel", "lat": 31.2397, "lng": 121.5080, "rating": 4.8, "avgCost": 2000, "tags": ["住宿"], "description": "陆家嘴顶级奢华酒店"},
+        {"id": "sh-h2", "name": "全季酒店(上海外滩店)", "category": "hotel", "lat": 31.2380, "lng": 121.4960, "rating": 4.5, "avgCost": 500, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "sh-h3", "name": "如家酒店", "category": "hotel", "lat": 31.2400, "lng": 121.5000, "rating": 4.2, "avgCost": 280, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "杭州": {
+      "name": "杭州",
+      "lat": 30.2741,
+      "lng": 120.1551,
+      "description": "人间天堂，西湖美景",
+      "attractions": [
+        {"id": "hz-1", "name": "西湖", "category": "attraction", "lat": 30.2741, "lng": 120.1551, "rating": 4.9, "cost": 0, "duration": 240, "tags": ["自然风光", "摄影"], "description": "杭州的灵魂"},
+        {"id": "hz-2", "name": "灵隐寺", "category": "attraction", "lat": 30.2380, "lng": 120.1060, "rating": 4.7, "cost": 75, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "江南著名古刹"},
+        {"id": "hz-3", "name": "雷峰塔", "category": "attraction", "lat": 30.2550, "lng": 120.1720, "rating": 4.5, "cost": 40, "duration": 60, "tags": ["历史文化", "摄影"], "description": "白娘子传说中的雷峰塔"},
+        {"id": "hz-4", "name": "断桥残雪", "category": "attraction", "lat": 30.2750, "lng": 120.1460, "rating": 4.5, "cost": 0, "duration": 30, "tags": ["自然风光", "历史文化"], "description": "西湖十景之一"},
+        {"id": "hz-5", "name": "西溪湿地", "category": "attraction", "lat": 30.2580, "lng": 120.0550, "rating": 4.6, "cost": 80, "duration": 240, "tags": ["自然风光", "亲子活动"], "description": "国家5A级景区"},
+        {"id": "hz-6", "name": "宋城", "category": "attraction", "lat": 30.2400, "lng": 120.1900, "rating": 4.5, "cost": 300, "duration": 360, "tags": ["娱乐", "历史文化"], "description": "仿宋代主题公园"},
+        {"id": "hz-7", "name": "河坊街", "category": "shopping", "lat": 30.2600, "lng": 120.1500, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食", "历史文化"], "description": "杭州最古老的商业街"},
+        {"id": "hz-8", "name": "九溪十八涧", "category": "attraction", "lat": 30.1950, "lng": 120.1450, "rating": 4.6, "cost": 0, "duration": 180, "tags": ["自然风光", "摄影"], "description": "杭州最美的徒步路线"},
+        {"id": "hz-9", "name": "钱塘江大桥", "category": "attraction", "lat": 30.2100, "lng": 120.1700, "rating": 4.4, "cost": 0, "duration": 60, "tags": ["历史文化", "摄影"], "description": "中国自行设计建造的第一座双层铁路公路两用桥"},
+        {"id": "hz-10", "name": "湖滨银泰", "category": "shopping", "lat": 30.2700, "lng": 120.1600, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["购物"], "description": "西湖边的大型购物中心"}
+      ],
+      "restaurants": [
+        {"id": "hz-r1", "name": "楼外楼", "category": "restaurant", "lat": 30.2730, "lng": 120.1580, "rating": 4.6, "avgCost": 200, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "hz-r2", "name": "知味观", "category": "restaurant", "lat": 30.2650, "lng": 120.1520, "rating": 4.5, "avgCost": 60, "tags": ["美食"], "description": "杭州知名小吃店"},
+        {"id": "hz-r3", "name": "外婆家", "category": "restaurant", "lat": 30.2680, "lng": 120.1560, "rating": 4.4, "avgCost": 80, "tags": ["美食"], "description": "杭州连锁杭帮菜馆"},
+        {"id": "hz-r4", "name": "绿茶餐厅", "category": "restaurant", "lat": 30.2660, "lng": 120.1540, "rating": 4.4, "avgCost": 70, "tags": ["美食"], "description": "创意杭帮菜"}
+      ],
+      "hotels": [
+        {"id": "hz-h1", "name": "杭州西湖国宾馆", "category": "hotel", "lat": 30.2580, "lng": 120.1580, "rating": 4.9, "avgCost": 2500, "tags": ["住宿"], "description": "西湖边的国宾级酒店"},
+        {"id": "hz-h2", "name": "全季酒店(杭州西湖店)", "category": "hotel", "lat": 30.2700, "lng": 120.1550, "rating": 4.5, "avgCost": 450, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "hz-h3", "name": "如家酒店", "category": "hotel", "lat": 30.2680, "lng": 120.1520, "rating": 4.2, "avgCost": 260, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "西安": {
+      "name": "西安",
+      "lat": 34.3416,
+      "lng": 108.9398,
+      "description": "十三朝古都，丝绸之路起点",
+      "attractions": [
+        {"id": "xa-1", "name": "兵马俑", "category": "attraction", "lat": 34.3800, "lng": 109.2730, "rating": 4.9, "cost": 120, "duration": 240, "tags": ["历史文化"], "description": "世界第八大奇迹"},
+        {"id": "xa-2", "name": "大雁塔", "category": "attraction", "lat": 34.2170, "lng": 108.9550, "rating": 4.6, "cost": 30, "duration": 90, "tags": ["历史文化"], "description": "唐代佛教圣地"},
+        {"id": "xa-3", "name": "西安城墙", "category": "attraction", "lat": 34.2620, "lng": 108.9460, "rating": 4.7, "cost": 54, "duration": 180, "tags": ["历史文化"], "description": "中国现存规模最大的古代城垣"},
+        {"id": "xa-4", "name": "陕西历史博物馆", "category": "attraction", "lat": 34.2280, "lng": 108.9460, "rating": 4.8, "cost": 0, "duration": 240, "tags": ["历史文化"], "description": "陕西文物收藏最多的博物馆"},
+        {"id": "xa-5", "name": "大唐不夜城", "category": "attraction", "lat": 34.2150, "lng": 108.9530, "rating": 4.7, "cost": 0, "duration": 120, "tags": ["娱乐", "历史文化"], "description": "以盛唐文化为主题的仿唐步行街"},
+        {"id": "xa-6", "name": "华清池", "category": "attraction", "lat": 34.2480, "lng": 109.2050, "rating": 4.5, "cost": 120, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "唐代皇家温泉园林"},
+        {"id": "xa-7", "name": "回民街", "category": "shopping", "lat": 34.2680, "lng": 108.9400, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "西安著名的美食街"},
+        {"id": "xa-8", "name": "碑林博物馆", "category": "attraction", "lat": 34.2560, "lng": 108.9500, "rating": 4.6, "cost": 65, "duration": 120, "tags": ["历史文化"], "description": "收藏中国古代碑石时间最早的艺术宝库"},
+        {"id": "xa-9", "name": "钟楼", "category": "attraction", "lat": 34.2620, "lng": 108.9460, "rating": 4.6, "cost": 35, "duration": 60, "tags": ["历史文化"], "description": "西安钟楼"},
+        {"id": "xa-10", "name": "鼓楼", "category": "attraction", "lat": 34.2640, "lng": 108.9400, "rating": 4.5, "cost": 35, "duration": 60, "tags": ["历史文化"], "description": "西安鼓楼"}
+      ],
+      "restaurants": [
+        {"id": "xa-r1", "name": "老孙家羊肉泡馍", "category": "restaurant", "lat": 34.2650, "lng": 108.9420, "rating": 4.5, "avgCost": 50, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "xa-r2", "name": "同盛祥", "category": "restaurant", "lat": 34.2630, "lng": 108.9400, "rating": 4.5, "avgCost": 60, "tags": ["美食"], "description": "百年老店"},
+        {"id": "xa-r3", "name": "贾三灌汤包", "category": "restaurant", "lat": 34.2660, "lng": 108.9380, "rating": 4.4, "avgCost": 40, "tags": ["美食"], "description": "西安著名灌汤包"},
+        {"id": "xa-r4", "name": "德发长饺子馆", "category": "restaurant", "lat": 34.2620, "lng": 108.9460, "rating": 4.4, "avgCost": 60, "tags": ["美食"], "description": "中华老字号"}
+      ],
+      "hotels": [
+        {"id": "xa-h1", "name": "西安香格里拉大酒店", "category": "hotel", "lat": 34.2280, "lng": 108.9500, "rating": 4.7, "avgCost": 900, "tags": ["住宿"], "description": "城南豪华酒店"},
+        {"id": "xa-h2", "name": "全季酒店(西安钟楼店)", "category": "hotel", "lat": 34.2650, "lng": 108.9450, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "xa-h3", "name": "如家酒店", "category": "hotel", "lat": 34.2680, "lng": 108.9420, "rating": 4.2, "avgCost": 240, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "广州": {
+      "name": "广州",
+      "lat": 23.1291,
+      "lng": 113.2644,
+      "description": "千年商都，岭南文化中心",
+      "attractions": [
+        {"id": "gz-1", "name": "广州塔", "category": "attraction", "lat": 23.1060, "lng": 113.3245, "rating": 4.7, "cost": 150, "duration": 120, "tags": ["摄影", "娱乐"], "description": "广州新地标，小蛮腰"},
+        {"id": "gz-2", "name": "长隆旅游度假区", "category": "attraction", "lat": 23.0090, "lng": 113.3430, "rating": 4.8, "cost": 300, "duration": 480, "tags": ["亲子活动", "娱乐"], "description": "亚洲最大的主题乐园群"},
+        {"id": "gz-3", "name": "沙面岛", "category": "attraction", "lat": 23.1200, "lng": 113.2480, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "摄影"], "description": "欧陆风情小岛"},
+        {"id": "gz-4", "name": "陈家祠", "category": "attraction", "lat": 23.1340, "lng": 113.2620, "rating": 4.6, "cost": 10, "duration": 90, "tags": ["历史文化"], "description": "岭南建筑艺术的明珠"},
+        {"id": "gz-5", "name": "白云山", "category": "attraction", "lat": 23.1840, "lng": 113.2190, "rating": 4.5, "cost": 5, "duration": 240, "tags": ["自然风光"], "description": "广州的城市肺"},
+        {"id": "gz-6", "name": "北京路步行街", "category": "shopping", "lat": 23.1200, "lng": 113.2610, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "广州最繁华的商业街"},
+        {"id": "gz-7", "name": "珠江夜游", "category": "entertainment", "lat": 23.1060, "lng": 113.3245, "rating": 4.5, "cost": 100, "duration": 90, "tags": ["娱乐", "摄影"], "description": "欣赏珠江两岸夜景"},
+        {"id": "gz-8", "name": "越秀公园", "category": "attraction", "lat": 23.1370, "lng": 113.2620, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["自然风光", "历史文化"], "description": "广州最大的综合性公园"},
+        {"id": "gz-9", "name": "上下九步行街", "category": "shopping", "lat": 23.1180, "lng": 113.2450, "rating": 4.3, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "广州传统商业街"},
+        {"id": "gz-10", "name": "广东省博物馆", "category": "attraction", "lat": 23.1100, "lng": 113.3300, "rating": 4.6, "cost": 0, "duration": 180, "tags": ["历史文化"], "description": "国家一级博物馆"}
+      ],
+      "restaurants": [
+        {"id": "gz-r1", "name": "陶陶居", "category": "restaurant", "lat": 23.1160, "lng": 113.2460, "rating": 4.6, "avgCost": 120, "tags": ["美食"], "description": "百年老字号茶楼"},
+        {"id": "gz-r2", "name": "点都德", "category": "restaurant", "lat": 23.1200, "lng": 113.2500, "rating": 4.7, "avgCost": 100, "tags": ["美食"], "description": "广州知名早茶连锁"},
+        {"id": "gz-r3", "name": "广州酒家", "category": "restaurant", "lat": 23.1180, "lng": 113.2480, "rating": 4.6, "avgCost": 150, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "gz-r4", "name": "银记肠粉", "category": "restaurant", "lat": 23.1220, "lng": 113.2550, "rating": 4.4, "avgCost": 30, "tags": ["美食"], "description": "广州老字号肠粉店"}
+      ],
+      "hotels": [
+        {"id": "gz-h1", "name": "广州瑰丽酒店", "category": "hotel", "lat": 23.1220, "lng": 113.2700, "rating": 4.8, "avgCost": 1800, "tags": ["住宿"], "description": "广州最高酒店"},
+        {"id": "gz-h2", "name": "全季酒店(广州北京路店)", "category": "hotel", "lat": 23.1210, "lng": 113.2600, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "gz-h3", "name": "如家酒店", "category": "hotel", "lat": 23.1240, "lng": 113.2620, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "深圳": {
+      "name": "深圳",
+      "lat": 22.5431,
+      "lng": 114.0579,
+      "description": "创新之都，海滨城市",
+      "attractions": [
+        {"id": "sz-1", "name": "世界之窗", "category": "attraction", "lat": 22.5460, "lng": 113.9380, "rating": 4.6, "cost": 200, "duration": 360, "tags": ["娱乐", "摄影"], "description": "世界著名景点微缩景观"},
+        {"id": "sz-2", "name": "东部华侨城", "category": "attraction", "lat": 22.5480, "lng": 114.3230, "rating": 4.5, "cost": 200, "duration": 360, "tags": ["娱乐", "自然风光"], "description": "大型综合性旅游度假区"},
+        {"id": "sz-3", "name": "大梅沙", "category": "attraction", "lat": 22.5580, "lng": 114.3080, "rating": 4.4, "cost": 0, "duration": 180, "tags": ["自然风光", "娱乐"], "description": "深圳最著名的海滩"},
+        {"id": "sz-4", "name": "欢乐海岸", "category": "entertainment", "lat": 22.5260, "lng": 113.9720, "rating": 4.5, "cost": 0, "duration": 180, "tags": ["娱乐", "购物"], "description": "深圳湾畔的休闲娱乐区"},
+        {"id": "sz-5", "name": "深圳湾公园", "category": "attraction", "lat": 22.5300, "lng": 113.9680, "rating": 4.6, "cost": 0, "duration": 180, "tags": ["自然风光", "摄影"], "description": "深圳湾海滨公园"},
+        {"id": "sz-6", "name": "地王大厦", "category": "attraction", "lat": 22.5420, "lng": 114.0620, "rating": 4.4, "cost": 80, "duration": 60, "tags": ["摄影"], "description": "深圳标志性建筑"},
+        {"id": "sz-7", "name": "东门老街", "category": "shopping", "lat": 22.5400, "lng": 114.0720, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "深圳最繁华的商业区"},
+        {"id": "sz-8", "name": "红树林", "category": "attraction", "lat": 22.5280, "lng": 113.9660, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["自然风光"], "description": "国家级自然保护区"},
+        {"id": "sz-9", "name": "莲花山公园", "category": "attraction", "lat": 22.5480, "lng": 114.0560, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["自然风光"], "description": "深圳中心公园"},
+        {"id": "sz-10", "name": "大鹏古城", "category": "attraction", "lat": 22.6280, "lng": 114.3960, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["历史文化"], "description": "深圳历史最悠久的古城"}
+      ],
+      "restaurants": [
+        {"id": "sz-r1", "name": "丹桂轩", "category": "restaurant", "lat": 22.5460, "lng": 114.0600, "rating": 4.5, "avgCost": 120, "tags": ["美食"], "description": "深圳知名粤菜餐厅"},
+        {"id": "sz-r2", "name": "老碗会", "category": "restaurant", "lat": 22.5420, "lng": 114.0650, "rating": 4.4, "avgCost": 60, "tags": ["美食"], "description": "陕西风味连锁"},
+        {"id": "sz-r3", "name": "点都德", "category": "restaurant", "lat": 22.5440, "lng": 114.0680, "rating": 4.6, "avgCost": 100, "tags": ["美食"], "description": "广州知名早茶连锁"},
+        {"id": "sz-r4", "name": "潮江春", "category": "restaurant", "lat": 22.5480, "lng": 114.0580, "rating": 4.5, "avgCost": 150, "tags": ["美食"], "description": "潮汕菜餐厅"}
+      ],
+      "hotels": [
+        {"id": "sz-h1", "name": "深圳四季酒店", "category": "hotel", "lat": 22.5440, "lng": 114.0560, "rating": 4.8, "avgCost": 1500, "tags": ["住宿"], "description": "深圳中心豪华酒店"},
+        {"id": "sz-h2", "name": "全季酒店(深圳东门老街店)", "category": "hotel", "lat": 22.5410, "lng": 114.0700, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "sz-h3", "name": "如家酒店", "category": "hotel", "lat": 22.5430, "lng": 114.0650, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "重庆": {
+      "name": "重庆",
+      "lat": 29.5630,
+      "lng": 106.5516,
+      "description": "山城雾都，火锅之都",
+      "attractions": [
+        {"id": "cq-1", "name": "洪崖洞", "category": "attraction", "lat": 29.5840, "lng": 106.5860, "rating": 4.8, "cost": 0, "duration": 120, "tags": ["历史文化", "摄影"], "description": "巴渝传统吊脚楼群"},
+        {"id": "cq-2", "name": "解放碑", "category": "attraction", "lat": 29.5600, "lng": 106.5850, "rating": 4.5, "cost": 0, "duration": 60, "tags": ["历史文化", "购物"], "description": "重庆地标性建筑"},
+        {"id": "cq-3", "name": "长江索道", "category": "attraction", "lat": 29.5580, "lng": 106.5900, "rating": 4.4, "cost": 30, "duration": 30, "tags": ["娱乐", "摄影"], "description": "长江上的空中客车"},
+        {"id": "cq-4", "name": "磁器口古镇", "category": "attraction", "lat": 29.5760, "lng": 106.4960, "rating": 4.5, "cost": 0, "duration": 150, "tags": ["历史文化", "购物", "美食"], "description": "重庆千年古镇"},
+        {"id": "cq-5", "name": "李子坝轻轨站", "category": "attraction", "lat": 29.5640, "lng": 106.5460, "rating": 4.4, "cost": 0, "duration": 30, "tags": ["娱乐", "摄影"], "description": "轻轨穿楼奇观"},
+        {"id": "cq-6", "name": "武隆天生三桥", "category": "attraction", "lat": 29.2680, "lng": 107.8880, "rating": 4.7, "cost": 135, "duration": 240, "tags": ["自然风光"], "description": "世界自然遗产"},
+        {"id": "cq-7", "name": "南滨路", "category": "attraction", "lat": 29.5500, "lng": 106.5880, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["自然风光", "娱乐"], "description": "重庆最美滨江路"},
+        {"id": "cq-8", "name": "重庆动物园", "category": "attraction", "lat": 29.4880, "lng": 106.5360, "rating": 4.4, "cost": 25, "duration": 180, "tags": ["亲子活动"], "description": "重庆最大的动物园"},
+        {"id": "cq-9", "name": "奥陶纪", "category": "entertainment", "lat": 29.4280, "lng": 106.9680, "rating": 4.5, "cost": 200, "duration": 360, "tags": ["娱乐"], "description": "刺激的高空项目"},
+        {"id": "cq-10", "name": "白公馆", "category": "attraction", "lat": 29.5740, "lng": 106.5160, "rating": 4.4, "cost": 0, "duration": 60, "tags": ["历史文化"], "description": "革命历史纪念地"}
+      ],
+      "restaurants": [
+        {"id": "cq-r1", "name": "重庆小天鹅", "category": "restaurant", "lat": 29.5620, "lng": 106.5860, "rating": 4.6, "avgCost": 120, "tags": ["美食"], "description": "重庆火锅老字号"},
+        {"id": "cq-r2", "name": "刘一手火锅", "category": "restaurant", "lat": 29.5640, "lng": 106.5880, "rating": 4.5, "avgCost": 100, "tags": ["美食"], "description": "重庆知名火锅连锁"},
+        {"id": "cq-r3", "name": "小龙坎老火锅", "category": "restaurant", "lat": 29.5660, "lng": 106.5800, "rating": 4.6, "avgCost": 100, "tags": ["美食"], "description": "重庆网红火锅"},
+        {"id": "cq-r4", "name": "吴抄手", "category": "restaurant", "lat": 29.5600, "lng": 106.5840, "rating": 4.4, "avgCost": 40, "tags": ["美食"], "description": "重庆知名小吃"}
+      ],
+      "hotels": [
+        {"id": "cq-h1", "name": "重庆丽晶酒店", "category": "hotel", "lat": 29.5700, "lng": 106.5820, "rating": 4.8, "avgCost": 1500, "tags": ["住宿"], "description": "江北嘴豪华酒店"},
+        {"id": "cq-h2", "name": "全季酒店(重庆解放碑店)", "category": "hotel", "lat": 29.5580, "lng": 106.5860, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "cq-h3", "name": "如家酒店", "category": "hotel", "lat": 29.5610, "lng": 106.5830, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "南京": {
+      "name": "南京",
+      "lat": 32.0603,
+      "lng": 118.7969,
+      "description": "六朝古都，江南佳丽地",
+      "attractions": [
+        {"id": "nj-1", "name": "中山陵", "category": "attraction", "lat": 32.0620, "lng": 118.8140, "rating": 4.7, "cost": 0, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "中国近代建筑史上的杰作"},
+        {"id": "nj-2", "name": "明孝陵", "category": "attraction", "lat": 32.0480, "lng": 118.8120, "rating": 4.6, "cost": 70, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "世界文化遗产"},
+        {"id": "nj-3", "name": "夫子庙", "category": "attraction", "lat": 32.0280, "lng": 118.7960, "rating": 4.5, "cost": 35, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "南京最繁华的商业区"},
+        {"id": "nj-4", "name": "秦淮河", "category": "attraction", "lat": 32.0280, "lng": 118.7960, "rating": 4.6, "cost": 80, "duration": 60, "tags": ["自然风光", "娱乐"], "description": "南京的母亲河"},
+        {"id": "nj-5", "name": "总统府", "category": "attraction", "lat": 32.0480, "lng": 118.7940, "rating": 4.6, "cost": 35, "duration": 120, "tags": ["历史文化"], "description": "中国近代史上的重要遗址"},
+        {"id": "nj-6", "name": "玄武湖", "category": "attraction", "lat": 32.0640, "lng": 118.7860, "rating": 4.5, "cost": 0, "duration": 180, "tags": ["自然风光"], "description": "南京最大的城内公园"},
+        {"id": "nj-7", "name": "南京博物院", "category": "attraction", "lat": 32.0360, "lng": 118.8160, "rating": 4.7, "cost": 0, "duration": 240, "tags": ["历史文化"], "description": "中国三大博物馆之一"},
+        {"id": "nj-8", "name": "老门东", "category": "attraction", "lat": 32.0240, "lng": 118.7920, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "南京老城南历史街区"},
+        {"id": "nj-9", "name": "新街口", "category": "shopping", "lat": 32.0480, "lng": 118.7900, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物"], "description": "南京最繁华的商业中心"},
+        {"id": "nj-10", "name": "美龄宫", "category": "attraction", "lat": 32.0540, "lng": 118.8140, "rating": 4.5, "cost": 30, "duration": 60, "tags": ["历史文化"], "description": "宋美龄的别墅"}
+      ],
+      "restaurants": [
+        {"id": "nj-r1", "name": "南京大牌档", "category": "restaurant", "lat": 32.0280, "lng": 118.7960, "rating": 4.6, "avgCost": 60, "tags": ["美食"], "description": "南京知名连锁餐厅"},
+        {"id": "nj-r2", "name": "莲湖糕团店", "category": "restaurant", "lat": 32.0280, "lng": 118.7980, "rating": 4.4, "avgCost": 30, "tags": ["美食"], "description": "南京老字号甜品店"},
+        {"id": "nj-r3", "name": "鸭血粉丝汤", "category": "restaurant", "lat": 32.0260, "lng": 118.7960, "rating": 4.4, "avgCost": 25, "tags": ["美食"], "description": "南京特色小吃"},
+        {"id": "nj-r4", "name": "尹氏鸡汁汤包", "category": "restaurant", "lat": 32.0280, "lng": 118.7940, "rating": 4.5, "avgCost": 35, "tags": ["美食"], "description": "南京知名汤包店"}
+      ],
+      "hotels": [
+        {"id": "nj-h1", "name": "南京金陵饭店", "category": "hotel", "lat": 32.0480, "lng": 118.7900, "rating": 4.7, "avgCost": 1000, "tags": ["住宿"], "description": "南京老牌豪华酒店"},
+        {"id": "nj-h2", "name": "全季酒店(南京夫子庙店)", "category": "hotel", "lat": 32.0260, "lng": 118.7960, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "nj-h3", "name": "如家酒店", "category": "hotel", "lat": 32.0300, "lng": 118.7940, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "武汉": {
+      "name": "武汉",
+      "lat": 30.5928,
+      "lng": 114.3055,
+      "description": "九省通衢，长江明珠",
+      "attractions": [
+        {"id": "wh-1", "name": "黄鹤楼", "category": "attraction", "lat": 30.5420, "lng": 114.3160, "rating": 4.6, "cost": 70, "duration": 90, "tags": ["历史文化", "摄影"], "description": "江南三大名楼之一"},
+        {"id": "wh-2", "name": "东湖", "category": "attraction", "lat": 30.5500, "lng": 114.3660, "rating": 4.6, "cost": 0, "duration": 240, "tags": ["自然风光", "摄影"], "description": "中国最大的城中湖"},
+        {"id": "wh-3", "name": "武汉大学", "category": "attraction", "lat": 30.5480, "lng": 114.3620, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "中国最美大学之一"},
+        {"id": "wh-4", "name": "户部巷", "category": "shopping", "lat": 30.5400, "lng": 114.3120, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "武汉最著名的小吃街"},
+        {"id": "wh-5", "name": "长江大桥", "category": "attraction", "lat": 30.5420, "lng": 114.3160, "rating": 4.5, "cost": 0, "duration": 60, "tags": ["历史文化", "摄影"], "description": "长江上的第一座大桥"},
+        {"id": "wh-6", "name": "楚河汉街", "category": "shopping", "lat": 30.5360, "lng": 114.3560, "rating": 4.5, "cost": 0, "duration": 180, "tags": ["购物", "娱乐"], "description": "武汉最繁华的商业街"},
+        {"id": "wh-7", "name": "归元寺", "category": "attraction", "lat": 30.5240, "lng": 114.2880, "rating": 4.5, "cost": 20, "duration": 90, "tags": ["历史文化"], "description": "武汉著名古寺"},
+        {"id": "wh-8", "name": "辛亥革命博物馆", "category": "attraction", "lat": 30.5380, "lng": 114.3260, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["历史文化"], "description": "纪念辛亥革命的博物馆"},
+        {"id": "wh-9", "name": "晴川阁", "category": "attraction", "lat": 30.5460, "lng": 114.3080, "rating": 4.4, "cost": 0, "duration": 60, "tags": ["历史文化"], "description": "武汉著名楼阁"},
+        {"id": "wh-10", "name": "江汉路步行街", "category": "shopping", "lat": 30.5500, "lng": 114.3100, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "武汉最繁华的步行街"}
+      ],
+      "restaurants": [
+        {"id": "wh-r1", "name": "四季美汤包", "category": "restaurant", "lat": 30.5400, "lng": 114.3140, "rating": 4.5, "avgCost": 40, "tags": ["美食"], "description": "武汉老字号汤包店"},
+        {"id": "wh-r2", "name": "蔡林记热干面", "category": "restaurant", "lat": 30.5420, "lng": 114.3120, "rating": 4.4, "avgCost": 20, "tags": ["美食"], "description": "武汉老字号热干面"},
+        {"id": "wh-r3", "name": "老通城豆皮", "category": "restaurant", "lat": 30.5400, "lng": 114.3100, "rating": 4.4, "avgCost": 25, "tags": ["美食"], "description": "武汉老字号豆皮"},
+        {"id": "wh-r4", "name": "亢龙太子酒轩", "category": "restaurant", "lat": 30.5360, "lng": 114.3560, "rating": 4.5, "avgCost": 120, "tags": ["美食"], "description": "武汉知名鄂菜馆"}
+      ],
+      "hotels": [
+        {"id": "wh-h1", "name": "武汉万达瑞华酒店", "category": "hotel", "lat": 30.5360, "lng": 114.3580, "rating": 4.7, "avgCost": 1000, "tags": ["住宿"], "description": "楚河汉街豪华酒店"},
+        {"id": "wh-h2", "name": "全季酒店(武汉黄鹤楼店)", "category": "hotel", "lat": 30.5400, "lng": 114.3160, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "wh-h3", "name": "如家酒店", "category": "hotel", "lat": 30.5420, "lng": 114.3140, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "苏州": {
+      "name": "苏州",
+      "lat": 31.2990,
+      "lng": 120.5850,
+      "description": "人间天堂，园林之城",
+      "attractions": [
+        {"id": "sz-1", "name": "拙政园", "category": "attraction", "lat": 31.2990, "lng": 120.5910, "rating": 4.8, "cost": 80, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "中国四大名园之一"},
+        {"id": "sz-2", "name": "留园", "category": "attraction", "lat": 31.2840, "lng": 120.5800, "rating": 4.7, "cost": 55, "duration": 90, "tags": ["历史文化", "自然风光"], "description": "中国四大名园之一"},
+        {"id": "sz-3", "name": "平江路", "category": "attraction", "lat": 31.3040, "lng": 120.6000, "rating": 4.6, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "苏州古城内的历史街区"},
+        {"id": "sz-4", "name": "寒山寺", "category": "attraction", "lat": 31.2920, "lng": 120.5580, "rating": 4.5, "cost": 20, "duration": 60, "tags": ["历史文化"], "description": "因《枫桥夜泊》闻名的古寺"},
+        {"id": "sz-5", "name": "山塘街", "category": "attraction", "lat": 31.2900, "lng": 120.5700, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "购物", "美食"], "description": "苏州最古老的街道"},
+        {"id": "sz-6", "name": "周庄", "category": "attraction", "lat": 31.1180, "lng": 120.8000, "rating": 4.6, "cost": 100, "duration": 240, "tags": ["历史文化", "自然风光"], "description": "中国第一水乡"},
+        {"id": "sz-7", "name": "同里", "category": "attraction", "lat": 31.0820, "lng": 120.7800, "rating": 4.5, "cost": 80, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "江南六大古镇之一"},
+        {"id": "sz-8", "name": "金鸡湖", "category": "attraction", "lat": 31.3200, "lng": 120.6280, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["自然风光", "摄影"], "description": "苏州工业园区的核心景区"},
+        {"id": "sz-9", "name": "观前街", "category": "shopping", "lat": 31.2980, "lng": 120.5960, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "苏州最繁华的商业街"},
+        {"id": "sz-10", "name": "狮子林", "category": "attraction", "lat": 31.3010, "lng": 120.5940, "rating": 4.6, "cost": 40, "duration": 90, "tags": ["历史文化", "自然风光"], "description": "以假山闻名的古典园林"}
+      ],
+      "restaurants": [
+        {"id": "sz-r1", "name": "松鹤楼", "category": "restaurant", "lat": 31.2980, "lng": 120.5960, "rating": 4.6, "avgCost": 150, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "sz-r2", "name": "得月楼", "category": "restaurant", "lat": 31.2960, "lng": 120.5940, "rating": 4.5, "avgCost": 120, "tags": ["美食"], "description": "苏州知名苏帮菜馆"},
+        {"id": "sz-r3", "name": "哑巴生煎", "category": "restaurant", "lat": 31.3020, "lng": 120.5980, "rating": 4.5, "avgCost": 35, "tags": ["美食"], "description": "苏州知名生煎包"},
+        {"id": "sz-r4", "name": "陆长兴", "category": "restaurant", "lat": 31.2960, "lng": 120.5940, "rating": 4.4, "avgCost": 25, "tags": ["美食"], "description": "苏州老字号面馆"}
+      ],
+      "hotels": [
+        {"id": "sz-h1", "name": "苏州柏悦酒店", "category": "hotel", "lat": 31.3200, "lng": 120.6280, "rating": 4.8, "avgCost": 1200, "tags": ["住宿"], "description": "金鸡湖畔豪华酒店"},
+        {"id": "sz-h2", "name": "全季酒店(苏州观前街店)", "category": "hotel", "lat": 31.2980, "lng": 120.5960, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "sz-h3", "name": "如家酒店", "category": "hotel", "lat": 31.3000, "lng": 120.5980, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "青岛": {
+      "name": "青岛",
+      "lat": 36.0671,
+      "lng": 120.3826,
+      "description": "海滨城市，啤酒之都",
+      "attractions": [
+        {"id": "qd-1", "name": "崂山", "category": "attraction", "lat": 36.1560, "lng": 120.6660, "rating": 4.7, "cost": 150, "duration": 360, "tags": ["自然风光", "历史文化"], "description": "中国海岸线第一高峰"},
+        {"id": "qd-2", "name": "栈桥", "category": "attraction", "lat": 36.0620, "lng": 120.3800, "rating": 4.5, "cost": 0, "duration": 60, "tags": ["自然风光", "摄影"], "description": "青岛标志性建筑"},
+        {"id": "qd-3", "name": "八大关", "category": "attraction", "lat": 36.0580, "lng": 120.3980, "rating": 4.6, "cost": 0, "duration": 120, "tags": ["历史文化", "摄影"], "description": "万国建筑博览苑"},
+        {"id": "qd-4", "name": "五四广场", "category": "attraction", "lat": 36.0600, "lng": 120.4100, "rating": 4.5, "cost": 0, "duration": 60, "tags": ["自然风光", "摄影"], "description": "青岛城市地标"},
+        {"id": "qd-5", "name": "奥帆中心", "category": "attraction", "lat": 36.0620, "lng": 120.4120, "rating": 4.5, "cost": 60, "duration": 90, "tags": ["娱乐", "摄影"], "description": "2008年奥运会帆船比赛场地"},
+        {"id": "qd-6", "name": "第一海水浴场", "category": "attraction", "lat": 36.0560, "lng": 120.4000, "rating": 4.4, "cost": 0, "duration": 180, "tags": ["自然风光", "娱乐"], "description": "青岛最著名的海水浴场"},
+        {"id": "qd-7", "name": "啤酒博物馆", "category": "attraction", "lat": 36.0660, "lng": 120.3580, "rating": 4.5, "cost": 60, "duration": 90, "tags": ["历史文化"], "description": "了解青岛啤酒历史"},
+        {"id": "qd-8", "name": "小鱼山", "category": "attraction", "lat": 36.0600, "lng": 120.3920, "rating": 4.4, "cost": 15, "duration": 60, "tags": ["自然风光", "摄影"], "description": "俯瞰青岛全景的最佳地点"},
+        {"id": "qd-9", "name": "台东步行街", "category": "shopping", "lat": 36.0700, "lng": 120.3660, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "青岛最繁华的商业街"},
+        {"id": "qd-10", "name": "石老人", "category": "attraction", "lat": 36.1000, "lng": 120.4600, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["自然风光"], "description": "天然形成的老人石像"}
+      ],
+      "restaurants": [
+        {"id": "qd-r1", "name": "船歌鱼水饺", "category": "restaurant", "lat": 36.0600, "lng": 120.4000, "rating": 4.6, "avgCost": 90, "tags": ["美食"], "description": "青岛知名海鲜水饺"},
+        {"id": "qd-r2", "name": "春和楼", "category": "restaurant", "lat": 36.0620, "lng": 120.3800, "rating": 4.5, "avgCost": 120, "tags": ["美食"], "description": "中华老字号"},
+        {"id": "qd-r3", "name": "王姐烧烤", "category": "restaurant", "lat": 36.0700, "lng": 120.3660, "rating": 4.4, "avgCost": 50, "tags": ["美食"], "description": "青岛知名烧烤"},
+        {"id": "qd-r4", "name": "青岛啤酒屋", "category": "restaurant", "lat": 36.0660, "lng": 120.3580, "rating": 4.5, "avgCost": 60, "tags": ["美食"], "description": "品尝正宗青岛啤酒"}
+      ],
+      "hotels": [
+        {"id": "qd-h1", "name": "青岛瑞吉酒店", "category": "hotel", "lat": 36.0620, "lng": 120.4120, "rating": 4.8, "avgCost": 1500, "tags": ["住宿"], "description": "奥帆中心豪华酒店"},
+        {"id": "qd-h2", "name": "全季酒店(青岛栈桥店)", "category": "hotel", "lat": 36.0620, "lng": 120.3800, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "qd-h3", "name": "如家酒店", "category": "hotel", "lat": 36.0640, "lng": 120.3820, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "厦门": {
+      "name": "厦门",
+      "lat": 24.4798,
+      "lng": 118.0894,
+      "description": "海上花园，文艺之城",
+      "attractions": [
+        {"id": "xm-1", "name": "鼓浪屿", "category": "attraction", "lat": 24.4670, "lng": 118.0810, "rating": 4.8, "cost": 35, "duration": 360, "tags": ["历史文化", "自然风光"], "description": "世界文化遗产"},
+        {"id": "xm-2", "name": "厦门大学", "category": "attraction", "lat": 24.4560, "lng": 118.0880, "rating": 4.6, "cost": 0, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "中国最美大学之一"},
+        {"id": "xm-3", "name": "南普陀寺", "category": "attraction", "lat": 24.4540, "lng": 118.0860, "rating": 4.6, "cost": 0, "duration": 90, "tags": ["历史文化"], "description": "闽南著名古寺"},
+        {"id": "xm-4", "name": "环岛路", "category": "attraction", "lat": 24.4600, "lng": 118.1500, "rating": 4.6, "cost": 0, "duration": 180, "tags": ["自然风光", "娱乐"], "description": "厦门最美的海岸线"},
+        {"id": "xm-5", "name": "曾厝垵", "category": "attraction", "lat": 24.4460, "lng": 118.1060, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食", "娱乐"], "description": "厦门最文艺的渔村"},
+        {"id": "xm-6", "name": "胡里山炮台", "category": "attraction", "lat": 24.4580, "lng": 118.0960, "rating": 4.5, "cost": 25, "duration": 90, "tags": ["历史文化"], "description": "清代海防炮台"},
+        {"id": "xm-7", "name": "沙坡尾", "category": "attraction", "lat": 24.4500, "lng": 118.0840, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["娱乐", "购物", "美食"], "description": "厦门最文艺的街区"},
+        {"id": "xm-8", "name": "集美学村", "category": "attraction", "lat": 24.5040, "lng": 118.0660, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化", "自然风光"], "description": "陈嘉庚先生创办的学校群"},
+        {"id": "xm-9", "name": "中山路步行街", "category": "shopping", "lat": 24.4720, "lng": 118.0880, "rating": 4.4, "cost": 0, "duration": 120, "tags": ["购物", "美食"], "description": "厦门最繁华的商业街"},
+        {"id": "xm-10", "name": "日光岩", "category": "attraction", "lat": 24.4690, "lng": 118.0830, "rating": 4.6, "cost": 50, "duration": 90, "tags": ["自然风光", "摄影"], "description": "鼓浪屿的最高点"}
+      ],
+      "restaurants": [
+        {"id": "xm-r1", "name": "黄则和花生汤", "category": "restaurant", "lat": 24.4720, "lng": 118.0880, "rating": 4.5, "avgCost": 25, "tags": ["美食"], "description": "厦门老字号甜品店"},
+        {"id": "xm-r2", "name": "沙茶面", "category": "restaurant", "lat": 24.4680, "lng": 118.0860, "rating": 4.4, "avgCost": 25, "tags": ["美食"], "description": "厦门特色小吃"},
+        {"id": "xm-r3", "name": "吴再添小吃", "category": "restaurant", "lat": 24.4700, "lng": 118.0860, "rating": 4.4, "avgCost": 25, "tags": ["美食"], "description": "厦门老字号小吃店"},
+        {"id": "xm-r4", "name": "海蛎煎", "category": "restaurant", "lat": 24.4680, "lng": 118.0840, "rating": 4.5, "avgCost": 30, "tags": ["美食"], "description": "厦门特色小吃"}
+      ],
+      "hotels": [
+        {"id": "xm-h1", "name": "厦门华尔道夫酒店", "category": "hotel", "lat": 24.4600, "lng": 118.0960, "rating": 4.8, "avgCost": 1500, "tags": ["住宿"], "description": "环岛路豪华酒店"},
+        {"id": "xm-h2", "name": "全季酒店(厦门中山路店)", "category": "hotel", "lat": 24.4720, "lng": 118.0880, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "xm-h3", "name": "如家酒店", "category": "hotel", "lat": 24.4700, "lng": 118.0860, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    },
+    "丽江": {
+      "name": "丽江",
+      "lat": 26.8672,
+      "lng": 100.2345,
+      "description": "纳西古城，浪漫之都",
+      "attractions": [
+        {"id": "lj-1", "name": "丽江古城", "category": "attraction", "lat": 26.8670, "lng": 100.2340, "rating": 4.8, "cost": 80, "duration": 240, "tags": ["历史文化", "购物", "美食"], "description": "世界文化遗产"},
+        {"id": "lj-2", "name": "玉龙雪山", "category": "attraction", "lat": 27.0320, "lng": 100.2680, "rating": 4.8, "cost": 100, "duration": 360, "tags": ["自然风光"], "description": "北半球最近赤道终年积雪的山脉"},
+        {"id": "lj-3", "name": "束河古镇", "category": "attraction", "lat": 26.8900, "lng": 100.2080, "rating": 4.6, "cost": 40, "duration": 180, "tags": ["历史文化", "自然风光"], "description": "茶马古道上的重要集镇"},
+        {"id": "lj-4", "name": "拉市海", "category": "attraction", "lat": 26.8200, "lng": 100.1800, "rating": 4.5, "cost": 30, "duration": 180, "tags": ["自然风光", "娱乐"], "description": "丽江最大的高原湖泊"},
+        {"id": "lj-5", "name": "木府", "category": "attraction", "lat": 26.8660, "lng": 100.2340, "rating": 4.5, "cost": 60, "duration": 90, "tags": ["历史文化"], "description": "丽江古城的核心"},
+        {"id": "lj-6", "name": "黑龙潭", "category": "attraction", "lat": 26.8760, "lng": 100.2380, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["自然风光"], "description": "丽江古城的水源地"},
+        {"id": "lj-7", "name": "四方街", "category": "attraction", "lat": 26.8670, "lng": 100.2340, "rating": 4.6, "cost": 0, "duration": 60, "tags": ["购物", "美食"], "description": "丽江古城的中心广场"},
+        {"id": "lj-8", "name": "玉水寨", "category": "attraction", "lat": 27.0200, "lng": 100.2500, "rating": 4.4, "cost": 50, "duration": 90, "tags": ["自然风光", "历史文化"], "description": "丽江纳西族的文化圣地"},
+        {"id": "lj-9", "name": "白沙古镇", "category": "attraction", "lat": 26.9080, "lng": 100.2200, "rating": 4.5, "cost": 0, "duration": 120, "tags": ["历史文化"], "description": "丽江最古老的古镇"},
+        {"id": "lj-10", "name": "蓝月谷", "category": "attraction", "lat": 27.0160, "lng": 100.2580, "rating": 4.7, "cost": 0, "duration": 120, "tags": ["自然风光", "摄影"], "description": "玉龙雪山脚下的美丽山谷"}
+      ],
+      "restaurants": [
+        {"id": "lj-r1", "name": "纳西阿妈土鸡火锅", "category": "restaurant", "lat": 26.8670, "lng": 100.2340, "rating": 4.5, "avgCost": 80, "tags": ["美食"], "description": "丽江特色火锅"},
+        {"id": "lj-r2", "name": "阿婆腊排骨", "category": "restaurant", "lat": 26.8660, "lng": 100.2320, "rating": 4.5, "avgCost": 60, "tags": ["美食"], "description": "丽江特色美食"},
+        {"id": "lj-r3", "name": "丽江粑粑", "category": "restaurant", "lat": 26.8670, "lng": 100.2340, "rating": 4.4, "avgCost": 20, "tags": ["美食"], "description": "丽江传统小吃"},
+        {"id": "lj-r4", "name": "水性杨花", "category": "restaurant", "lat": 26.8660, "lng": 100.2320, "rating": 4.4, "avgCost": 30, "tags": ["美食"], "description": "丽江特色蔬菜"}
+      ],
+      "hotels": [
+        {"id": "lj-h1", "name": "丽江古城英迪格酒店", "category": "hotel", "lat": 26.8670, "lng": 100.2340, "rating": 4.8, "avgCost": 1200, "tags": ["住宿"], "description": "古城内豪华酒店"},
+        {"id": "lj-h2", "name": "全季酒店(丽江古城店)", "category": "hotel", "lat": 26.8650, "lng": 100.2320, "rating": 4.5, "avgCost": 400, "tags": ["住宿"], "description": "高性价比商务酒店"},
+        {"id": "lj-h3", "name": "如家酒店", "category": "hotel", "lat": 26.8650, "lng": 100.2300, "rating": 4.2, "avgCost": 250, "tags": ["住宿"], "description": "经济实惠的连锁酒店"}
+      ]
+    }
+  }
+}
