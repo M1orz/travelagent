@@ -4,8 +4,34 @@ import { AuthRequest, authMiddleware } from '../middleware/auth'
 import { planTrip } from '../services/tripPlanner'
 import { saveTrip, saveTripPlan, getUserTrips, getTripById, getTripPlanDetail, deleteTrip, generateUUID, getCurrentTime } from '../database'
 import { TripPlan, TripPlanInput } from '../types/trip'
+import placesData from '../data/places.json'
+const cities = placesData.cities
 
 const router = Router()
+
+// 获取支持的城市列表
+router.get('/cities', (_req, res: Response) => {
+  try {
+    const supportedCities = Object.keys(cities).map((key) => ({
+      name: cities[key].name,
+      description: cities[key].description,
+      lat: cities[key].lat,
+      lng: cities[key].lng,
+      attractionCount: cities[key].attractions.length,
+    }))
+    
+    res.json({
+      success: true,
+      data: supportedCities,
+    })
+  } catch (error) {
+    console.error('获取城市列表错误:', error)
+    res.status(500).json({
+      success: false,
+      error: '服务器错误',
+    })
+  }
+})
 
 // 创建行程计划
 router.post(

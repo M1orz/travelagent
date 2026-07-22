@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
 // 每日颜色映射
 const dayColors: Record<number, string> = {
@@ -10,7 +10,15 @@ const dayColors: Record<number, string> = {
   6: '#FFC107',
   7: '#E91E63',
 }
-import { Loader2, MapPin, Sparkles, Calendar, DollarSign, Clock, Star, Map } from 'lucide-react'
+import { Loader2, MapPin, Sparkles, Calendar, DollarSign, Clock, Star, Map, X, ChevronRight, Search } from 'lucide-react'
+
+interface City {
+  name: string
+  description: string
+  lat: number
+  lng: number
+  attractionCount: number
+}
 import Button from '@/components/ui/Button'
 import Card from '@/components/ui/Card'
 import Input from '@/components/ui/Input'
@@ -42,6 +50,37 @@ export default function Planner() {
   const [isGenerating, setIsGenerating] = useState(false)
   const [error, setError] = useState('')
   const [selectedDay, setSelectedDay] = useState<number | 'all'>('all')
+  const [cities, setCities] = useState<City[]>([])
+  const [showCitiesModal, setShowCitiesModal] = useState(false)
+  const [citySearch, setCitySearch] = useState('')
+
+  useEffect(() => {
+    fetchCities()
+  }, [])
+
+  const fetchCities = async () => {
+    try {
+      const response = await fetch('http://localhost:3001/api/trips/cities')
+      const data = await response.json()
+      if (data.success) {
+        setCities(data.data)
+      }
+    } catch (error) {
+      console.error('获取城市列表失败:', error)
+    }
+  }
+
+  const filteredCities = cities.filter(
+    (city) =>
+      city.name.toLowerCase().includes(citySearch.toLowerCase()) ||
+      city.description.toLowerCase().includes(citySearch.toLowerCase())
+  )
+
+  const selectCity = (cityName: string) => {
+    setFormData({ ...formData, destination: cityName })
+    setShowCitiesModal(false)
+    setCitySearch('')
+  }
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -174,16 +213,33 @@ export default function Planner() {
               </div>
             )}
 
-            <Input
-              id="destination"
-              label="目的地"
-              placeholder="例如：成都、西安、杭州"
-              value={formData.destination}
-              onChange={(e) =>
-                setFormData({ ...formData, destination: e.target.value })
-              }
-              required
-            />
+            <div>
+              <label htmlFor="destination" className="block text-sm font-medium text-gray-700 mb-2">
+                目的地
+              </label>
+              <div className="relative">
+                <Input
+                  id="destination"
+                  placeholder="例如：成都、西安、杭州"
+                  value={formData.destination}
+                  onChange={(e) =>
+                    setFormData({ ...formData, destination: e.target.value })
+                  }
+                  required
+                  className="pr-28"
+                />
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={() => setShowCitiesModal(true)}
+                  className="absolute right-2 top-1/2 -translate-y-1/2 bg-white hover:bg-gray-50"
+                >
+                  <MapPin className="h-4 w-4 mr-1" />
+                  选择城市
+                </Button>
+              </div>
+            </div>
 
             <div className="grid grid-cols-2 gap-4">
               <Input
@@ -522,8 +578,86 @@ export default function Planner() {
               </div>
             </Card>
           )}
+            {/* 城市选择弹窗 */}
+    {showCitiesModal && (
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div
+          className="absolute inset-0 bg-black/50 backdrop-blur-sm"
+          onClick={() => setShowCitiesModal(false)}
+        />
+        <div className="relative w-full max-w-lg bg-white rounded-2xl shadow-2xl overflow-hidden">
+          {/* 弹窗头部 */}
+          <div className="p-6 border-b border-gray-100">
+            <div className="flex items-center justify-between">
+              <h3 className="text-lg font-semibold text-gray-900">选择目的地城市</h3>
+              <button
+                onClick={() => setShowCitiesModal(false)}
+                className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+              >
+                <X className="h-5 w-5 text-gray-500" />
+              </button>
+            </div>
+            <p className="text-sm text-gray-500 mt-1">共支持 {cities.length} 个城市</p>
+            
+            {/* 搜索框 */}
+            <div className="relative mt-4">
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+              <Input
+                placeholder="搜索城市名称..."
+                value={citySearch}
+                onChange={(e) => setCitySearch(e.target.value)}
+                className="pl-10"
+              />
+            </div>
+          </div>
+
+          {/* 城市列表 */}
+          <div className="max-h-[500px] overflow-y-auto p-2">
+            {filteredCities.length === 0 ? (
+              <div className="text-center py-12 text-gray-500">
+                <MapPin className="h-12 w-12 mx-auto mb-3 opacity-30" />
+                <p>未找到匹配的城市</p>
+              </div>
+            ) : (
+              <div className="space-y-2">
+                {filteredCities.map((city) => (
+                  <button
+                    key={city.name}
+                    onClick={() => selectCity(city.name)}
+                    className="w-full flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors text-left group"
+                  >
+                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-100 to-purple-100 flex items-center justify-center">
+                      <MapPin className="h-5 w-5 text-blue-600" />
+                    </div>
+                    <div className="flex-1">
+                      <div className="flex items-center gap-2">
+                        <span className="font-medium text-gray-900">{city.name}</span>
+                        <Badge variant="gray" size="sm">{city.attractionCount} 个景点</Badge>
+                      </div>
+                      <p className="text-sm text-gray-500">{city.description}</p>
+                    </div>
+                    <ChevronRight className="h-5 w-5 text-gray-300 group-hover:text-gray-500 transition-colors" />
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* 弹窗底部 */}
+          <div className="p-4 border-t border-gray-100 bg-gray-50">
+            <Button
+              variant="outline"
+              className="w-full"
+              onClick={() => setShowCitiesModal(false)}
+            >
+              关闭
+            </Button>
+          </div>
         </div>
       </div>
+    )}
     </div>
+  </div>
+</div>
   )
 }
